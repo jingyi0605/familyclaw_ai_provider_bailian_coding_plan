@@ -1,0 +1,4 @@
+{
+  "zh-CN": "百炼 Coding Plan 插件。请求编码、快任务提速、思考模式关闭和上下文裁剪都放在插件内实现，不再依赖内置 provider 特判。",
+  "en-US": "Bailian Coding Plan plugin with plugin-side request shaping, fast-task tuning, thinking disablement, and context trimming."
+}
